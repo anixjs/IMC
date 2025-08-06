@@ -1,0 +1,170 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="IMC.MainPage">
+
+    <ScrollView >
+        <StackLayout BackgroundColor="#60B2E4">
+            <Image Source="fundo.png" Aspect="AspectFit"/>
+
+
+
+            <StackLayout  Padding="10"
+                     Margin="5">
+                <Label
+                    Text="INSIRA A SUA ALTURA"
+                    Style="{StaticResource labelTitulos}"
+                    />
+
+                <Entry
+                    x:Name="txtAltura"
+                    Style="{StaticResource txt}"
+                    />
+
+                <Label
+                    Text="INSIRA O SEU PESO"
+                    Style="{StaticResource labelTitulos}"
+                    />
+
+                <Entry
+                    x:Name="txtPeso"
+                    Style="{StaticResource txt}"
+                    />
+
+                <Grid
+                    RowDefinitions="*,70,*,*,*,*,*,*,*,*"
+                    ColumnDefinitions="*,*">
+                    <Button
+                        x:Name="btnCalcular"
+                        Grid.Row="0" Grid.Column="0"
+                        Text="Calcular"
+                        Style="{StaticResource botaoComum}"
+                        Clicked="btnCalcular_Clicked"
+                        />
+
+                    <Button
+                        x:Name="btnLimpar"
+                        Grid.Row="0" Grid.Column="1"
+                        Text="Limpar"
+                        Style="{StaticResource botaoComum}"
+                        Clicked="btnLimpar_Clicked"
+                        />
+
+                    <Label
+                        x:Name="lblResultado"
+                        Grid.Row="1" Grid.ColumnSpan="2"
+                        Text="Resultado"
+                        Style="{StaticResource labelResposta}"
+                        />
+
+                    <Label
+                        Grid.Row="2" Grid.ColumnSpan="2"
+                        Text="VALORES DE REFERÊNCIA"
+                        Style="{StaticResource labelTituloTabela}"
+                        />
+
+                    <Label
+                        x:Name="lblValorFaixa1"
+                        Grid.Row="3" Grid.Column="0"
+                        Text="Abaixo de 17"
+                        Style="{StaticResource labelTabela}"
+                        />
+
+                    <Label
+                        x:Name="lblRefFaixa1"
+                        Grid.Row="3" Grid.Column="1"
+                        Text="Muito abaixo do peso"
+                        Style="{StaticResource labelTabela}"
+                        />
+                    <Label
+                    x:Name="lblValorFaixa2"
+                    Grid.Row="4" Grid.Column="0"
+                    Text="Entre 17 e 18,49"
+                    Style="{StaticResource labelTabela}"
+                    />
+
+                    <Label
+                    x:Name="lblRefFaixa2"
+                    Grid.Row="4" Grid.Column="1"
+                    Text="Abaixo do peso"
+                    Style="{StaticResource labelTabela}"
+                    />
+
+                    <Label
+                    x:Name="lblValorFaixa3"
+                    Grid.Row="5" Grid.Column="0"
+                    Text="Entre 18,5 e 24,99"
+                    Style="{StaticResource labelTabela}"
+                    />
+
+                    <Label
+                    x:Name="lblRefFaixa3"
+                    Grid.Row="5" Grid.Column="1"
+                    Text="Peso normal"
+                    Style="{StaticResource labelTabela}"
+                    />
+
+                    <Label
+                    x:Name="lblValorFaixa4"
+                    Grid.Row="6" Grid.Column="0"
+                    Text="Entre 25 e 29,99"
+                    Style="{StaticResource labelTabela}"
+                    />
+
+                    <Label
+                    x:Name="lblRefFaixa4"
+                    Grid.Row="6" Grid.Column="1"
+                    Text="Acima do Peso"
+                    Style="{StaticResource labelTabela}"
+                    />
+
+                    <Label
+                    x:Name="lblValorFaixa5"
+                    Grid.Row="7" Grid.Column="0"
+                    Text="Entre 30 e 34,99"
+                    Style="{StaticResource labelTabela}"
+                    />
+
+                    <Label
+                    x:Name="lblRefFaixa5"
+                    Grid.Row="7" Grid.Column="1"
+                    Text="Obesidade I"
+                    Style="{StaticResource labelTabela}"
+                    />
+
+                    <Label
+                    x:Name="lblValorFaixa6"
+                    Grid.Row="8" Grid.Column="0"
+                    Text="Entre 35 e 39,99"
+                    Style="{StaticResource labelTabela}"
+                    />
+
+                    <Label
+                    x:Name="lblRefFaixa6"
+                    Grid.Row="8" Grid.Column="1"
+                    Text="Obesidade II"
+                    Style="{StaticResource labelTabela}"
+                    />
+
+
+                    <Label
+                    x:Name="lblValorFaixa7"
+                    Grid.Row="9" Grid.Column="0"
+                    Text="Acima de 40"
+                    Style="{StaticResource labelTabela}"
+                    />
+
+                    <Label
+                    x:Name="lblRefFaixa7"
+                    Grid.Row="9" Grid.Column="1"
+                    Text="Obesidade III"
+                    Style="{StaticResource labelTabela}"
+                    />
+                </Grid>
+            </StackLayout>
+
+        </StackLayout>
+    </ScrollView>
+
+
+</ContentPage>
